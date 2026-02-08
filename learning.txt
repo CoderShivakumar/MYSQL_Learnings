@@ -1,0 +1,8 @@
+SELECT
+used to get certain values from the table,which can contains duplicate
+
+
+
+SELECT DISTINCT item FROM Orders;
+
+Used for getting unique value from the table
